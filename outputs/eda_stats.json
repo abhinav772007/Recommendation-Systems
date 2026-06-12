@@ -1,0 +1,35 @@
+{
+  "rating_stats": {
+    "mean_rating": 3.433118295796079,
+    "median_rating": 3.0,
+    "std_rating": 1.0809218742777602,
+    "pct_positive": 48.97699978621999,
+    "pct_negative": 19.773393191735515
+  },
+  "user_stats": {
+    "total_users": 1668,
+    "median_ratings_per_user": 33.5,
+    "mean_ratings_per_user": 47.67446043165467,
+    "max_ratings_per_user": 160,
+    "top1pct_users_pct_ratings": 3.077174582814602
+  },
+  "movie_stats": {
+    "total_movies": 465,
+    "median_ratings_per_movie": 126.0,
+    "top20_pct_of_ratings": 11.850957608681984,
+    "top1pct_movies_pct_ratings": 2.459727619119478
+  },
+  "temporal_stats": {
+    "date_range": "2000-01-01 \u2013 2005-12-31",
+    "peak_month": "2002-03",
+    "avg_rating_trend": "stable"
+  },
+  "sparsity_stats": {
+    "n_users": 1668,
+    "n_movies": 465,
+    "n_ratings": 79521,
+    "possible_interactions": 775620,
+    "sparsity_pct": 89.74742786416027,
+    "density_pct": 10.25257213583972
+  }
+}
